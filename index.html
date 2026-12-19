@@ -1,0 +1,626 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Descubre los productos CBM de salud y bienestar y conoce nuevas oportunidades de emprendimiento con Silvania Ordoñez.">
+
+    <title>CBM Salud y Bienestar | Silvania Ordoñez</title>
+
+    <!-- BOOTSTRAP -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- ESTILOS -->
+    <link rel="stylesheet" href="estilos.css">
+
+    <!-- ICONOS -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- =====================================
+         MENU DE NAVEGACION
+    ====================================== -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#inicio">
+                Silvania Ordoñez | CBM
+            </a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu"
+                aria-controls="menu"
+                aria-expanded="false"
+                aria-label="Abrir menú">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#productos">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                         <a class="nav-link" href="#experiencia">
+                          Mi experiencia
+                          </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#oportunidad">Oportunidad</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre">Sobre mí</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- =====================================
+         PORTADA PRINCIPAL
+    ====================================== -->
+
+    <section id="inicio" class="hero">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-6">
+
+                    <p class="subtitulo-cbm">
+                        Bienestar • Oportunidad • Emprendimiento
+                    </p>
+
+                    <h1>
+                        Transforma tu bienestar
+                        y descubre nuevas oportunidades
+                    </h1>
+
+                    <p class="lead">
+                        Conoce la línea completa de productos CBM diseñados
+                        para complementar un estilo de vida saludable,
+                        activo y equilibrado.
+                    </p>
+
+                    <p>
+                       Más que productos, CBM es una comunidad de 
+                       personas que comparten bienestar, aprendizaje y crecimiento.
+
+                    </p>
+
+                    <p>
+                        Si deseas cuidar de ti o conocer una nueva oportunidad para 
+                        crecer personal y profesionalmente, estaré encantada de acompañarte en ese camino.
+                    
+                    </p>
+                    <p>
+                        Da hoy el primer paso y descubre todo lo que puedes lograr.
+                    </p>
+
+                    <div class="mt-4">
+
+                        <a
+                            href="#productos"
+                            class="btn btn-light btn-lg me-2">
+
+                            Ver productos
+
+                        </a>
+
+                        <a
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            href="https://wa.me/34664497317?text=Hola%20Silvania,%20quiero%20m%C3%A1s%20informaci%C3%B3n"
+                            class="btn btn-success btn-lg">
+
+                            <i class="fab fa-whatsapp"></i>
+                            WhatsApp
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-6 text-center">
+
+                    <img
+                        src="img/silvania-hero.jfif"
+                        class="hero-img"
+                        alt="Silvania Ordoñez">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         ESTADISTICAS
+    ====================================== -->
+
+    <section class="estadisticas">
+
+        <div class="container">
+
+            <div class="row text-center">
+
+                <div class="col-md-4">
+
+                    <h3>40+</h3>
+                    <p>Productos</p>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <h3>100%</h3>
+                    <p>Atención personalizada</p>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <h3>WhatsApp</h3>
+                    <p>Respuesta directa</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         CATALOGO DE PRODUCTOS
+    ====================================== -->
+
+    <section id="productos">
+
+        <div class="container">
+
+            <h2 class="titulo">
+                Catálogo de Productos
+            </h2>
+
+
+            <!-- BUSCADOR -->
+
+            <div class="row justify-content-center">
+
+                <div class="col-md-8 col-lg-6">
+
+                    <input
+                        type="text"
+                        id="buscarProducto"
+                        class="form-control buscador"
+                        placeholder="Buscar un producto..."
+                        aria-label="Buscar productos">
+
+                </div>
+
+            </div>
+
+
+            <!-- FILTROS Y CONTADOR -->
+
+            <div class="row mt-4 mb-3">
+
+                <div class="col-12">
+
+                    <div
+                        id="categoriasProductos"
+                        class="categorias-productos">
+                    </div>
+
+                    <p
+                        id="contadorProductos"
+                        class="contador-productos">
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCTOS -->
+
+            <div class="row" id="productosContainer">
+
+                <!-- Los productos se cargan automáticamente desde app.js -->
+
+            </div>
+
+
+            <!-- BOTON VER MAS -->
+
+            <div class="text-center mt-4">
+
+                <button
+                    type="button"
+                    id="verMasProductos"
+                    class="btn btn-vermas">
+
+                    Ver más productos
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+<!-- =====================================
+     MI EXPERIENCIA CBM
+====================================== -->
+
+<section id="experiencia">
+
+    <div class="container">
+
+        <h2 class="titulo">
+            Mi camino con CBM
+        </h2>
+
+        
+
+        <div class="row g-4">
+
+            <!-- FOTO 1: MI EXPERIENCIA -->
+
+            <div class="col-6 col-lg-4">
+
+                <div class="experiencia-card">
+
+                    <img
+                        src="img/experiencia-1.png"
+                        alt="Silvania utilizando productos CBM"
+                        loading="lazy">
+
+                    <div class="experiencia-info">
+
+                        <span>MI CAMINO</span>
+
+                        <h3>Descubriendo nuevos productos </h3>
+
+                        <p>
+                            Siempre me gusta conocer 
+                            de primera mano aquello que recomiendo.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            
+
+            <!-- FOTO 2: COMPARTIENDO -->
+
+            <div class="col-6 col-lg-4">
+
+                <div class="experiencia-card">
+
+                    <img
+                        src="img/experiencia-3.png"
+                        alt="Silvania compartiendo productos CBM"
+                        loading="lazy">
+
+                    <div class="experiencia-info">
+
+                        <span>COMPARTIENDO</span>
+                        <h3>Presentando los productos</h3>
+
+                        <p>
+                        Compartiendo información y
+                        resolviendo dudas sobre los productos CBM.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+
+            <!-- FOTO 3: CON OTRAS PERSONAS -->
+
+            <div class="col-6 col-lg-4">
+
+                <div class="experiencia-card">
+
+                    <img
+                        src="img/experiencia-5.png"
+                        alt="Encuentro de Silvania con otras personas"
+                        loading="lazy">
+
+                    <div class="experiencia-info">
+
+                        <span>FORMACIÓN</span>
+                        <h3>Aprender y crecer</h3>
+
+
+                        <p>
+                            Participando en espacios 
+                            donde siempre hay algo nuevo que aprender.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOTO 4: DEMOSTRACION PUBLICA -->
+
+            <div class="col-6 col-lg-4">
+
+                <div class="experiencia-card">
+
+                    <img
+                        src="img/experiencia-6.jpg"
+                        alt="Silvania presentando productos CBM"
+                        loading="lazy">
+
+                    <div class="experiencia-info">
+
+                        <span>EN COMUNIDAD</span>
+
+                        <h3>Momentos que inspiran</h3>
+
+                        <p>
+                        Conociendo personas y 
+                        compartiendo experiencias enriquecedoras.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        
+
+    </div>
+
+</section>
+
+    <!-- =====================================
+         OPORTUNIDAD CBM
+    ====================================== -->
+
+    <section id="oportunidad">
+
+        <div class="container">
+
+            <h2 class="titulo text-white">
+                🚀 Una oportunidad para crecer
+            </h2>
+
+            <div class="row">
+
+                <div class="col-lg-8 mx-auto text-center">
+
+        
+
+                    <p>
+                        Si te interesa conocer mejor CBM, descubrir cómo funciona
+                        el equipo o simplemente resolver tus dudas, estaré encantada
+                        de compartir mi experiencia contigo.
+                    </p>
+                    <p>
+                        Sin compromisos y con total cercanía, para que puedas valorar
+                        si esta oportunidad encaja contigo.
+</p>
+
+                    <ul class="lista-oportunidad">
+
+                        <li>✅ Formación continua</li>
+                        <li>✅ Desarrollo personal</li>
+                        <li>✅ Comunidad de apoyo</li>
+                        <li>✅ Oportunidad de crecimiento</li>
+
+                    </ul>
+
+                    <a
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        href="https://wa.me/34664497317?text=Hola%20Silvania,%20quiero%20informaci%C3%B3n%20sobre%20la%20oportunidad%20CBM"
+                        class="btn btn-warning btn-lg">
+
+                        Quiero más información
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         SOBRE SILVANIA
+    ====================================== -->
+
+    <section id="sobre">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-5">
+
+                    <img
+                        src="img/silvania-about.jfif"
+                        class="about-img"
+                        alt="Silvania Ordoñez">
+
+                </div>
+
+
+                <div class="col-lg-7">
+
+                    
+
+                    <p>
+Hola, soy Silvania Ordoñez, distribuidora independiente CBM.
+</p>
+
+<p>
+Estoy aquí para ayudarte a mejorar tu bienestar
+con productos de calidad y una atención cercana.
+</p>
+
+<p>
+Si además buscas una oportunidad de crecimiento,
+estaré encantada de mostrarte cómo formar parte
+de nuestro equipo.
+</p>
+
+<p>
+Cuenta conmigo para acompañarte en cada paso.
+</p>
+
+                   
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         CONTACTO
+    ====================================== -->
+
+    <section id="contacto">
+
+        <div class="container text-center">
+
+            <h2>
+                ¿Hablamos?
+            </h2>
+
+            <p>
+                Estaré encantada de ayudarte.
+            </p>
+
+            <a
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://wa.me/34664497317"
+                class="btn btn-light btn-lg">
+
+                <i class="fab fa-whatsapp"></i>
+                WhatsApp
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer>
+
+        <p>
+            © 2026 Silvania Ordoñez | CBM Bienestar
+        </p>
+
+    </footer>
+
+
+    <!-- =====================================
+         WHATSAPP FLOTANTE
+    ====================================== -->
+
+    <a
+        href="https://wa.me/34664497317"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="whatsapp"
+        aria-label="Contactar por WhatsApp">
+
+        <i class="fab fa-whatsapp"></i>
+
+    </a>
+
+
+    <!-- =====================================
+         JAVASCRIPT
+    ====================================== -->
+
+    <script src="productos.js"></script>
+
+    <script src="app.js"></script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>

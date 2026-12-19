@@ -1,0 +1,988 @@
+
+/* =========================================
+   CBM SALUD Y BIENESTAR
+   SILVANIA ORDOÑEZ
+   DISEÑO RESPONSIVE COMPLETO
+========================================= */
+
+/* =========================================
+   1. VARIABLES Y CONFIGURACION GENERAL
+========================================= */
+
+:root {
+    --morado: #4b2374;
+    --morado2: #6d30a3;
+    --dorado: #d4af37;
+    --blanco: #ffffff;
+    --gris: #f5f5f5;
+    --verde: #25d366;
+    --texto: #333333;
+    --sombra: 0 5px 18px rgba(0,0,0,.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+html {
+    scroll-padding-top: 85px;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+    font-family: 'Segoe UI', sans-serif;
+    background: #fafafa;
+    color: var(--texto);
+    padding-top: 80px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* =========================================
+   2. MENU DE NAVEGACION
+========================================= */
+
+.navbar {
+    background: rgba(75,35,116,.97);
+    backdrop-filter: blur(10px);
+    padding: 12px 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: white !important;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 10px;
+    padding: 10px 12px !important;
+    transition: .3s;
+}
+
+.nav-link:hover {
+    color: var(--dorado) !important;
+}
+
+.navbar-toggler {
+    border: 1px solid white;
+    padding: 6px 10px;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+/* =========================================
+   3. PORTADA PRINCIPAL HERO
+========================================= */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            rgba(75,35,116,.78),
+            rgba(109,48,163,.78)
+        ),
+        url("img/fondo-cbm.jfif");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+    padding: 100px 0;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.subtitulo-cbm {
+    color: var(--dorado);
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.hero-img {
+    width: 100%;
+    max-width: 550px;
+    border-radius: 30px;
+
+    box-shadow:
+        0 25px 50px rgba(0,0,0,.30);
+
+    transition: .4s;
+}
+
+.hero-img:hover {
+    transform: scale(1.03);
+}
+
+/* =========================================
+   4. BOTONES GENERALES
+========================================= */
+
+.btn {
+    transition: .3s;
+}
+
+.btn-success {
+    background: var(--verde);
+    border-color: var(--verde);
+    padding: 13px 25px;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.btn-success:hover {
+    background: #1eae54;
+    border-color: #1eae54;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   5. ESTADISTICAS
+========================================= */
+
+.estadisticas {
+    padding: 50px 0;
+    background: white;
+}
+
+.estadisticas h3 {
+    color: var(--morado);
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.estadisticas p {
+    color: #555;
+    margin-bottom: 0;
+}
+
+/* =========================================
+   6. TITULOS Y SECCIONES
+========================================= */
+
+.titulo {
+    text-align: center;
+    color: var(--morado);
+    font-weight: 700;
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+}
+
+/* =========================================
+   7. CATALOGO DE PRODUCTOS
+========================================= */
+
+#productos {
+    padding: 90px 0;
+    background: #fafafa;
+}
+
+/* BUSCADOR */
+
+.buscador {
+    border-radius: 12px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+}
+
+.buscador:focus {
+    border-color: var(--morado2);
+    box-shadow: 0 0 0 .2rem rgba(109,48,163,.15);
+}
+
+/* FILTROS DE CATEGORIAS */
+
+.categorias-productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.filtro-categoria {
+    border: 2px solid var(--morado2);
+    background: white;
+    color: var(--morado);
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.filtro-categoria:hover,
+.filtro-categoria.activo {
+    background: var(--morado);
+    color: white;
+    border-color: var(--morado);
+}
+
+/* CONTADOR */
+
+.contador-productos {
+    text-align: center;
+    color: #777;
+    font-size: .9rem;
+    margin: 20px 0 30px;
+}
+
+/* TARJETAS */
+
+.producto-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+
+    background: white;
+    border-radius: 18px;
+    padding: 18px;
+
+    box-shadow: var(--sombra);
+    transition: .3s;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 12px 25px rgba(0,0,0,.13);
+}
+
+/* IMAGEN DEL PRODUCTO */
+
+.producto-imagen {
+    width: 100%;
+    height: 190px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.producto-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: .3s;
+}
+
+.producto-card:hover .producto-imagen img {
+    transform: scale(1.04);
+}
+
+/* NOMBRE DEL PRODUCTO */
+
+.producto-card h3 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--texto);
+    margin: 10px 0;
+    line-height: 1.4;
+}
+
+/* CATEGORIA */
+
+.producto-card .categoria {
+    display: block;
+    color: var(--morado);
+    font-weight: 700;
+    font-size: .85rem;
+    margin-bottom: 5px;
+}
+
+/* DESCRIPCION */
+
+.producto-card .descripcion {
+    color: #666;
+    font-size: .9rem;
+    line-height: 1.5;
+    flex-grow: 1;
+    min-height: 0;
+}
+
+/* BOTON WHATSAPP DEL PRODUCTO */
+
+.producto-card .btn {
+    margin-top: auto;
+    font-size: .95rem;
+    padding: 11px 5px;
+    border-radius: 10px;
+}
+
+/* BOTON VER MAS */
+
+.btn-vermas {
+    background: var(--morado);
+    color: white;
+    border: 2px solid var(--morado);
+
+    border-radius: 30px;
+    padding: 13px 35px;
+
+    font-weight: 600;
+    transition: .3s;
+}
+
+.btn-vermas:hover {
+    background: var(--morado2);
+    border-color: var(--morado2);
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   8. SECCION OPORTUNIDAD CBM
+========================================= */
+
+#oportunidad {
+    padding: 100px 0;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--morado),
+            var(--morado2)
+        );
+
+    color: white;
+}
+
+#oportunidad .titulo {
+    color: white;
+}
+
+#oportunidad p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.lista-oportunidad {
+    list-style: none;
+    padding: 0;
+    margin-top: 30px;
+}
+
+.lista-oportunidad li {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+/* =========================================
+   9. SECCION SOBRE SILVANIA
+========================================= */
+
+#sobre {
+    background: white;
+    padding: 100px 0;
+}
+
+#sobre h2 {
+    color: var(--morado);
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+#sobre p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #555;
+}
+
+.about-img {
+    width: 100%;
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,.15);
+}
+
+/* =========================================
+   10. SECCION CONTACTO
+========================================= */
+
+#contacto {
+    background: var(--morado);
+    color: white;
+    padding: 100px 0;
+}
+
+#contacto h2 {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+#contacto p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+/* =========================================
+   11. FOOTER
+========================================= */
+
+footer {
+    background: #2e1846;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* =========================================
+   12. WHATSAPP FLOTANTE
+========================================= */
+
+.whatsapp {
+    position: fixed;
+
+    right: 20px;
+    bottom: 20px;
+
+    width: 58px;
+    height: 58px;
+
+    background: var(--verde);
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 30px;
+    text-decoration: none;
+
+    z-index: 999;
+
+    box-shadow:
+        0 4px 12px rgba(0,0,0,.25);
+
+    transition: .3s;
+}
+
+.whatsapp:hover {
+    background: #1eae54;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* =========================================
+   13. TABLETS
+========================================= */
+
+@media (max-width: 991px) {
+
+    body {
+        padding-top: 70px;
+    }
+
+    /* MENU */
+
+    .navbar-collapse {
+        background: var(--morado);
+        padding: 15px;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+
+    /* HERO */
+
+    .hero {
+        min-height: auto;
+        text-align: center;
+        padding: 100px 0 60px;
+    }
+
+    .hero h1 {
+        font-size: 2.7rem;
+    }
+
+    .hero-img {
+        max-width: 420px;
+        margin-top: 35px;
+    }
+
+    /* SECCIONES */
+
+    #productos,
+    #oportunidad,
+    #sobre,
+    #contacto {
+        padding: 70px 0;
+    }
+
+}
+
+/* =========================================
+   14. TELEFONOS MOVILES
+========================================= */
+
+@media (max-width: 576px) {
+
+    body {
+        padding-top: 65px;
+    }
+
+    /* MENU */
+
+    .navbar {
+        padding: 8px 0;
+    }
+
+    .navbar-brand {
+        font-size: .95rem;
+        max-width: 75%;
+        white-space: normal;
+    }
+
+    /* HERO */
+
+    .hero {
+        min-height: auto;
+        padding: 65px 0 45px;
+        text-align: center;
+    }
+
+    .subtitulo-cbm {
+        font-size: .8rem;
+        letter-spacing: 1px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+        line-height: 1.25;
+        margin-bottom: 20px;
+    }
+
+    .hero p {
+        font-size: .95rem;
+        line-height: 1.6;
+    }
+
+    .hero-img {
+        width: 100%;
+        max-width: 340px;
+        margin-top: 25px;
+        border-radius: 20px;
+    }
+
+    /* BOTONES HERO */
+
+    .hero .btn {
+        display: block;
+        width: 100%;
+        margin: 10px 0 !important;
+        font-size: 1rem;
+        padding: 13px;
+    }
+
+    /* ESTADISTICAS */
+
+    .estadisticas {
+        padding: 35px 0;
+    }
+
+    .estadisticas h3 {
+        font-size: 1.7rem;
+    }
+
+    .estadisticas p {
+        font-size: .9rem;
+    }
+
+    .estadisticas .col-md-4 {
+        margin-bottom: 20px;
+    }
+
+    /* TITULOS */
+
+    .titulo {
+        font-size: 1.7rem;
+        margin-bottom: 30px;
+    }
+
+    /* PRODUCTOS */
+
+    #productos {
+        padding: 55px 0;
+    }
+
+    .buscador {
+        padding: 13px;
+    }
+
+    /* CATEGORIAS */
+
+    .categorias-productos {
+        gap: 7px;
+        margin: 20px 0;
+    }
+
+    .filtro-categoria {
+        padding: 8px 11px;
+        font-size: .78rem;
+    }
+
+    .contador-productos {
+        font-size: .8rem;
+    }
+
+    /* TARJETAS DE PRODUCTOS */
+
+    .producto-card {
+        padding: 10px;
+        border-radius: 13px;
+    }
+
+    .producto-imagen {
+        height: 135px;
+        margin-bottom: 10px;
+    }
+
+    .producto-card h3 {
+        font-size: .95rem;
+        line-height: 1.3;
+    }
+
+    .producto-card .categoria {
+        font-size: .72rem;
+    }
+
+    .producto-card .descripcion {
+        font-size: .8rem;
+        line-height: 1.4;
+    }
+
+    .producto-card .btn {
+        font-size: .76rem;
+        padding: 9px 3px;
+    }
+
+    .btn-vermas {
+        padding: 12px 28px;
+        font-size: .95rem;
+    }
+
+    /* OPORTUNIDAD */
+
+    #oportunidad {
+        padding: 55px 0;
+    }
+
+    #oportunidad p {
+        font-size: .95rem;
+    }
+
+    .lista-oportunidad li {
+        font-size: .95rem;
+        margin-bottom: 12px;
+    }
+
+    #oportunidad .btn {
+        display: block;
+        width: 100%;
+        font-size: .95rem;
+        padding: 13px;
+    }
+
+    /* SOBRE MI */
+
+    #sobre {
+        padding: 55px 0;
+    }
+
+    #sobre h2 {
+        font-size: 1.8rem;
+        margin-top: 15px;
+    }
+
+    #sobre p {
+        font-size: .95rem;
+        line-height: 1.7;
+    }
+
+    .about-img {
+        border-radius: 15px;
+        margin-bottom: 20px;
+    }
+
+    /* CONTACTO */
+
+    #contacto {
+        padding: 55px 15px;
+    }
+
+    #contacto h2 {
+        font-size: 1.7rem;
+    }
+
+    /* FOOTER */
+
+    footer {
+        padding: 20px 10px;
+        font-size: .85rem;
+    }
+
+    /* WHATSAPP */
+
+    .whatsapp {
+        width: 52px;
+        height: 52px;
+        right: 15px;
+        bottom: 15px;
+        font-size: 26px;
+    }
+
+}
+
+/* =========================================
+   15. PANTALLAS MUY PEQUEÑAS
+========================================= */
+
+@media (max-width: 360px) {
+
+    .hero h1 {
+        font-size: 1.75rem;
+    }
+
+    .navbar-brand {
+        font-size: .85rem;
+    }
+
+    .producto-card {
+        padding: 8px;
+    }
+
+    .producto-imagen {
+        height: 110px;
+    }
+
+    .producto-card h3 {
+        font-size: .85rem;
+    }
+
+    .producto-card .descripcion {
+        font-size: .75rem;
+    }
+
+    .producto-card .btn {
+        font-size: .7rem;
+    }
+
+    .filtro-categoria {
+        padding: 7px 9px;
+        font-size: .72rem;
+    }
+
+}
+
+/* =====================================
+   MI EXPERIENCIA CBM
+===================================== */
+
+#experiencia {
+    padding: 90px 0;
+    background: #f7f3fa;
+}
+
+.experiencia-intro {
+    max-width: 750px;
+    margin: -15px auto 45px;
+    text-align: center;
+    color: #666;
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+/* TARJETAS */
+
+.experiencia-card {
+    height: 100%;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+.experiencia-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,.13);
+}
+
+/* FOTOGRAFIAS */
+
+.experiencia-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+    display: block;
+    background: #fff;
+    padding: 10px;
+}
+
+.experiencia-card:hover img {
+    transform: scale(1.04);
+}
+
+/* INFORMACION */
+
+.experiencia-info {
+    padding: 22px;
+}
+
+.experiencia-info span {
+    display: inline-block;
+    color: var(--morado2);
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.experiencia-info h3 {
+    color: var(--morado);
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.experiencia-info p {
+    color: #666;
+    font-size: .88rem;
+    line-height: 1.5;
+    
+}
+
+/* MENSAJE FINAL */
+
+.experiencia-final {
+    margin-top: 55px;
+    padding: 40px 25px;
+    text-align: center;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 18px rgba(0,0,0,.06);
+}
+
+.experiencia-final h3 {
+    color: var(--morado);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.experiencia-final p {
+    color: #666;
+    max-width: 650px;
+    margin: 0 auto 25px;
+    line-height: 1.7;
+}
+
+/* TABLETS */
+
+@media (max-width: 991px) {
+
+    .experiencia-card img {
+        height: 230px;
+    }
+
+}
+
+/* MOVILES */
+
+@media (max-width: 576px) {
+
+    #experiencia {
+        padding: 55px 0;
+    }
+
+    .experiencia-intro {
+        font-size: .9rem;
+        margin: -10px auto 30px;
+    }
+
+    .experiencia-card {
+        border-radius: 13px;
+    }
+
+    .experiencia-card img {
+        height: 155px;
+    }
+
+    .experiencia-info {
+        padding: 12px;
+    }
+
+    .experiencia-info span {
+        font-size: .62rem;
+        letter-spacing: .5px;
+    }
+
+    .experiencia-info h3 {
+        font-size: .95rem;
+        line-height: 1.3;
+    }
+
+    .experiencia-info p {
+        font-size: .78rem;
+        line-height: 1.4;
+    }
+
+    .experiencia-final {
+        margin-top: 35px;
+        padding: 30px 18px;
+    }
+
+    .experiencia-final h3 {
+        font-size: 1.3rem;
+    }
+
+    .experiencia-final p {
+        font-size: .9rem;
+    }
+
+}
